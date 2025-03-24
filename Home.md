@@ -4,4 +4,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](README.md)
+[Explicación del proyecto](https://github.com/vicman7/hyperblog/blob/main/README.md)
