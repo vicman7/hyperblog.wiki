@@ -6,6 +6,6 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Explicación del proyecto](https://github.com/vicman7/hyperblog/blob/main/README.md)  
 
-[Arquitectura](./Arquitectura)\n  
+[Arquitectura](./Arquitectura)  
 
 [Documentación](./Documentacion)
